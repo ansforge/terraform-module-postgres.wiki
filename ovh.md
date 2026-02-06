@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "ovh" {
-  source = "git::https://github.com/ansforge/terraform-module-postgres.git?ref=ovh/v1.0.0"
+  source = "git::https://github.com/ansforge/terraform-module-postgres.git?ref=ovh/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -47,6 +47,7 @@ No modules.
 | <a name="input_flavor"></a> [flavor](#input\_flavor) | Flavor for the PostgreSQL instance. | `string` | n/a | yes |
 | <a name="input_network_id"></a> [network\_id](#input\_network\_id) | Network ID for the PostgreSQL instance. | `string` | n/a | yes |
 | <a name="input_node_count"></a> [node\_count](#input\_node\_count) | Number of nodes for the PostgreSQL instance. | `number` | n/a | yes |
+| <a name="input_ovh"></a> [ovh](#input\_ovh) | n/a | <pre>object({<br/>    endpoint   = string,<br/>    project_id = string<br/>  })</pre> | n/a | yes |
 | <a name="input_plan"></a> [plan](#input\_plan) | Plan for the PostgreSQL instance. | `string` | n/a | yes |
 | <a name="input_postgres_version"></a> [postgres\_version](#input\_postgres\_version) | PostgreSQL version. | `string` | n/a | yes |
 | <a name="input_service_name"></a> [service\_name](#input\_service\_name) | Service name. | `string` | n/a | yes |
@@ -66,6 +67,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2026-02-06)
+
+- :twisted_rightwards_arrows:**[PR #3](https://github.com/ansforge/terraform-module-postgres/pull/3)** - feat: integrate provider
+- feat: add OVH variable for endpoint and project ID
+- feat: rename versions.tf to providers.tf and add OVH provider configuration
 
 ## `v1.0.0` (2026-01-30)
 
