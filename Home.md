@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [ovh](/ansforge/terraform-module-postgres/wiki/ovh) | v1.1.0 |
+| [ovh](/ansforge/terraform-module-postgres/wiki/ovh) | v1.2.0 |
 
 ## How to Use
 
